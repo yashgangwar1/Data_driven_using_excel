@@ -1,0 +1,99 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "start_timestamp": "2026-01-28T11:31:04.721Z",
+        "line": 5,
+        "name": "Validate signup with Excel row 1 (first data row)",
+        "description": "",
+        "id": "sign-up-bookswagon;validate-signup-with-excel-row-1-(first-data-row)",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 8637868200,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "I am on the BooksWagon signup page",
+            "match": {
+              "location": "ValidChecking.DataCheck.openSignupPage()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 822983600,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "I sign up using excel row 1 expecting \"pass\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "1",
+                  "offset": 26
+                },
+                {
+                  "val": "\"pass\"",
+                  "offset": 38
+                }
+              ],
+              "location": "ValidChecking.DataCheck.signup_from_excel_row(java.lang.Integer,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 8260590000,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I click captcha and wait",
+            "match": {
+              "location": "ValidChecking.DataCheck.click_captcha_and_wait()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 2212641800,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "I click continue",
+            "match": {
+              "location": "ValidChecking.DataCheck.click_continue()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 485738000,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "Signup should match expected result",
+            "match": {
+              "location": "ValidChecking.DataCheck.validateResult()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@signup"
+          }
+        ]
+      }
+    ],
+    "name": "Sign up BooksWagon",
+    "description": "",
+    "id": "sign-up-bookswagon",
+    "keyword": "Feature",
+    "uri": "file:Resources/features/SignUp.feature",
+    "tags": []
+  }
+]
